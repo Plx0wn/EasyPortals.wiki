@@ -1,4 +1,4 @@
-_## How create portals?_
+## _How create portals?_
 
 First, create the portal name with this command:
 
@@ -8,7 +8,7 @@ Now, define where the portal lead. Go to your destination and type:
 
 `/portals setlocation <name>`
 
-_## How players use portals?_
+## _How players use portals?_
 
 There are two way for players use this portal:
 
