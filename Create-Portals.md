@@ -1,0 +1,20 @@
+### How create portals?
+
+First, create the portal name with this command:
+
+`/portals create <name>`
+
+Now, define where the portal lead. Go to your destination and type:
+
+`/portals setlocation <name>`
+
+### How players use portals?
+
+There are two way for players use this portal:
+
+**Create a teleport-block:**
+
+Type `/portals setblock <name>` and click on a Gold Block (Can be changed in settings).
+If players walk on this block, they'll be teleported on defined location. 
+
+**Create a teleportation sign:**
