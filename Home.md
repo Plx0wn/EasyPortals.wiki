@@ -1,3 +1,8 @@
-# Welcome to the EasyPortals wiki!
+# EasyPortals wiki
 
+EasyPortals is a Spigot Plugin. You can create some portals and player can be teleported with a block or a sign.
+
+### Supported Versions :
+This plugin work only on Spigot Server! Get it [here](https://www.spigotmc.org/wiki/buildtools/)
+Support **1.12.x**, **1.11.x**, **1.10.x**, **1.9.x**, **1.8.x**, **1.7.10**
 
