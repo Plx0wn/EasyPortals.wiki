@@ -1,4 +1,4 @@
-# EasyPortals wiki
+## EasyPortals wiki
 
 ### Introduction:
 
