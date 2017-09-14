@@ -12,3 +12,6 @@ Support version **1.12.x**, **1.11.x**, **1.10.x**, **1.9.x**, **1.8.x**, **1.7.
 ### Commands and Permissions:
 Get all commands here!
 
+### How create portals?
+Get tutorial [here](https://github.com/Plx0wn/EasyPortals/wiki/Create-Portals)!
+
